@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Palak ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="landing">
+
+<div class="background"></div>
+
+<div class="landing-box">
+
+<h1>
+Happy Birthday
+<br>
+Dear Lovely Little Sister ❤️
+</h1>
+
+<p>
+A little surprise is waiting for you...
+</p>
+
+<button id="surpriseBtn">
+🎁 Click Here To See Your Surprise
+</button>
+
+</div>
+
+<div class="hearts"></div>
+
+<script src="script.js"></script>
+
+<script>
+
+document.getElementById("surpriseBtn").addEventListener("click",()=>{
+
+window.location.href="loader.html";
+
+});
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preparing Your Surprise ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="loader-page">
+
+<div class="loader-bg"></div>
+
+<div class="loader-container">
+
+<h1>💖 Preparing Something Special...</h1>
+
+<p>Just For You, <strong>Palak ❤️</strong></p>
+
+<div class="loading">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+</div>
+
+<div class="hearts"></div>
+
+<script src="script.js"></script>
+
+<script>
+
+// Auto Redirect After 3 Seconds
+
+setTimeout(function(){
+
+window.location.href="surprise.html";
+
+},3000);
+
+</script>
+
+</body>
+</html>
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+body{
+    color:#fff;
+    background:#000;
+}
+
+/* =========================
+   LANDING PAGE
+========================= */
+
+.landing{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#12001f,#3d0066,#7209b7,#ff4da6);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+.background{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+}
+
+.landing-box{
+    position:relative;
+    z-index:5;
+    text-align:center;
+    width:90%;
+    max-width:700px;
+    padding:30px;
+}
+
+.landing-box h1{
+    font-size:50px;
+    font-weight:700;
+    line-height:1.3;
+    text-shadow:0 0 25px #ff4da6;
+    animation:glow 2s infinite alternate;
+}
+
+.landing-box p{
+    margin:25px 0;
+    font-size:20px;
+    color:#f8dfff;
+}
+
+#surpriseBtn,
+button{
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:#ff4da6;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 0 25px #ff4da6;
+}
+
+#surpriseBtn:hover,
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 40px hotpink;
+}
+
+/* =========================
+   LOADER PAGE
+========================= */
+
+.loader-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    position:relative;
+    background:linear-gradient(135deg,#12001f,#4a0072,#1b0033);
+}
+
+.loader-bg{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+}
+
+.loader-container{
+    position:relative;
+    z-index:5;
+    text-align:center;
+}
+
+.loader-container h1{
+    font-size:42px;
+    margin-bottom:20px;
+    animation:glow 2s infinite alternate;
+}
+
+.loader-container p{
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.loading{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+}
+
+.loading span{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#ff4da6;
+    animation:bounce .8s infinite;
+}
+
+.loading span:nth-child(2){
+    animation-delay:.2s;
+}
+
+.loading span:nth-child(3){
+    animation-delay:.4s;
+}
+
+/* =========================
+   COMMON ANIMATIONS
+========================= */
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 10px hotpink;
+}
+
+to{
+text-shadow:0 0 35px hotpink;
+}
+
+}
+
+@keyframes bounce{
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}/* =========================
+   SURPRISE PAGE
+========================= */
+
+.surprise{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#12001f,#4a0072,#7209b7,#ff4da6);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+.glass{
+    position:relative;
+    z-index:5;
+    width:95%;
+    max-width:430px;
+    padding:25px;
+    text-align:center;
+    border-radius:25px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    box-shadow:0 0 35px rgba(255,105,180,.45);
+    animation:popup .9s ease;
+}
+
+.glass h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.glass h1{
+    font-size:34px;
+    color:#fff;
+    margin-bottom:10px;
+    text-shadow:0 0 20px hotpink;
+}
+
+.subtitle{
+    color:#ffd6ff;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.slider{
+    width:100%;
+    height:350px;
+    overflow:hidden;
+    border-radius:18px;
+    margin:20px auto;
+}
+
+.slide{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:none;
+}
+
+.slide.active{
+    display:block;
+    animation:fade .8s;
+}
+
+.message{
+    margin-top:15px;
+    line-height:1.8;
+    font-size:16px;
+}
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+footer{
+    margin-top:25px;
+    color:#ffd6ff;
+    font-size:14px;
+    opacity:.8;
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    bottom:-30px;
+    color:#ff66b3;
+    animation:rise linear forwards;
+}
+
+@keyframes rise{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* =========================
+   EXTRA ANIMATIONS
+========================= */
+
+@keyframes popup{
+
+0%{
+opacity:0;
+transform:scale(.7);
+}
+
+100%{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.landing-box h1{
+font-size:34px;
+}
+
+.landing-box p{
+font-size:17px;
+}
+
+.loader-container h1{
+font-size:30px;
+}
+
+.loader-container p{
+font-size:17px;
+}
+
+.glass{
+padding:18px;
+}
+
+.glass h1{
+font-size:28px;
+}
+
+.glass h3{
+font-size:18px;
+}
+
+.subtitle{
+font-size:16px;
+}
+
+.slider{
+height:280px;
+}
+
+.message{
+font-size:15px;
+}
+
+button,
+#surpriseBtn{
+width:90%;
+font-size:17px;
+}
+
+}/* =========================
+   START BUTTON
+========================= */
+
+function startSurprise() {
+    window.location.href = "loader.html";
+}
+
+/* =========================
+   PHOTO SLIDESHOW
+========================= */
+
+const slides = document.querySelectorAll(".slide");
+
+if (slides.length > 0) {
+
+    let current = 0;
+
+    setInterval(() => {
+
+        slides[current].classList.remove("active");
+
+        current++;
+
+        if (current >= slides.length) {
+            current = 0;
+        }
+
+        slides[current].classList.add("active");
+
+    }, 2500);
+
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+const heartContainer = document.querySelector(".hearts");
+
+if (heartContainer) {
+
+    function createHeart() {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerHTML = "❤";
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.fontSize = (16 + Math.random() * 20) + "px";
+
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+        heartContainer.appendChild(heart);
+
+        setTimeout(() => {
+
+            heart.remove();
+
+        }, 10000);
+
+    }
+
+    setInterval(createHeart, 300);
+
+}
+
+/* =========================
+   SIMPLE CONFETTI
+========================= */
+
+function blastConfetti() {
+
+    const colors = [
+        "#ff4da6",
+        "#ff66cc",
+        "#ffd700",
+        "#ffffff",
+        "#00e5ff"
+    ];
+
+    for (let i = 0; i < 180; i++) {
+
+        let confetti = document.createElement("div");
+
+        confetti.style.position = "fixed";
+
+        confetti.style.width = "8px";
+
+        confetti.style.height = "8px";
+
+        confetti.style.background =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        confetti.style.top = "-20px";
+
+        confetti.style.borderRadius = "50%";
+
+        confetti.style.zIndex = "9999";
+
+        confetti.style.transition = "4s linear";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+
+            confetti.style.transform =
+                `translateY(${window.innerHeight + 100}px) rotate(720deg)`;
+
+            confetti.style.opacity = "0";
+
+        }, 50);
+
+        setTimeout(() => {
+
+            confetti.remove();
+
+        }, 4200);
+
+    }
+
+}
+
+/* =========================
+   MUSIC
+========================= */
+
+const music = document.getElementById("music");
+
+document.addEventListener("click", () => {
+
+    if (music) {
+
+        music.play().catch(() => {});
+
+    }
+
+}, { once: true });
+
+/* =========================
+   PAGE LOAD
+========================= */
+
+window.onload = () => {
+
+    blastConfetti();
+
+};<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise</title>
+
+<style>
+/* =========================
+   BASIC STYLE
+========================= */
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* =========================
+   START BUTTON
+========================= */
+#startBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 15px 30px;
+    font-size: 18px;
+    background: pink;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* =========================
+   SLIDESHOW
+========================= */
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+</style>
+</head>
+
+<body>
+
+<!-- START BUTTON -->
+<button id="startBtn" onclick="startSurprise()">Start Surprise 🎁</button>
+
+<!-- SLIDES -->
+<img class="slide active" src="img1.jpg">
+<img class="slide" src="img2.jpg">
+<img class="slide" src="img3.jpg">
+<img class="slide" src="img4.jpg">
+
+<script>
+
+/* =========================
+   START BUTTON ACTION
+========================= */
+function startSurprise() {
+    window.location.href = "loader.html";
+}
+
+/* =========================
+   SLIDESHOW
+========================= */
+const slides = document.querySelectorAll(".slide");
+
+if (slides.length > 0) {
+    let current = 0;
+
+    setInterval(() => {
+        slides[current].classList.remove("active");
+        current = (current + 1) % slides.length;
+        slides[current].classList.add("active");
+    }, 3000);
+}
+
+</script>
+
+</body>
+</html>
